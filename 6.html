@@ -1,0 +1,1075 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UTS - Ujian Tengah Semester - Maharah Qira'ah</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        luxury: {
+                            dark: '#0f172a',
+                            green: '#064e3b',
+                            gold: '#d4af37',
+                            goldlight: '#f3e5ab',
+                            cream: '#faf9f6',
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        sans: ['"Inter"', 'sans-serif'],
+                        arabic: ['"Amiri"', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        .gold-gradient-text {
+            background: linear-gradient(135deg, #d4af37 0%, #f3e5ab 50%, #d4af37 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .arabic-text {
+            line-height: 2.5;
+            font-size: 1.5rem;
+        }
+        @media (min-width: 768px) {
+            .arabic-text {
+                font-size: 1.75rem;
+            }
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(212, 175, 55, 0.3);
+        }
+        .dark-glass {
+            background: rgba(15, 23, 42, 0.8);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+        }
+        .question-card {
+            transition: all 0.3s ease;
+        }
+        .question-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px -10px rgba(212, 175, 55, 0.3);
+        }
+        .animate-fade-in {
+            animation: fadeIn 0.5s ease-in-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .essay-box {
+            min-height: 120px;
+        }
+    </style>
+</head>
+<body class="bg-luxury-cream text-luxury-dark font-sans antialiased">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-luxury-dark/95 backdrop-blur-md border-b border-luxury-gold/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <a href="index.html" class="flex items-center gap-3 group">
+                    <svg class="w-6 h-6 text-luxury-gold group-hover:-translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path></svg>
+                    <span class="font-serif text-lg font-bold text-luxury-gold">Kembali ke Beranda</span>
+                </a>
+                <div class="hidden md:flex items-center gap-2">
+                    <span class="text-gray-400 text-sm">UTS - Evaluasi Tengah Semester</span>
+                    <div class="w-32 h-1.5 bg-gray-700 rounded-full overflow-hidden">
+                        <div class="h-full bg-luxury-gold w-[50%]"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header Section -->
+    <header class="pt-32 pb-16 bg-luxury-dark relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-96 h-96 bg-luxury-gold/10 rounded-full blur-3xl -mr-20 -mt-20"></div>
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+            <div class="inline-block px-4 py-1 mb-6 border border-luxury-gold/50 rounded-full bg-luxury-gold/10">
+                <span class="text-luxury-gold text-xs font-semibold tracking-[0.2em] uppercase">Evaluasi Tengah Semester</span>
+            </div>
+            <h1 class="font-serif text-3xl md:text-5xl font-bold text-white mb-4">
+                Ujian Tengah <span class="gold-gradient-text italic">Semester</span>
+            </h1>
+            <h2 class="font-arabic text-3xl md:text-4xl text-luxury-goldlight mt-6 leading-relaxed" dir="rtl" lang="ar">
+                اِمْتِحَانُ مُنْتَصَفِ الْفَصْلِ الدِّرَاسِيِّ
+            </h2>
+            <p class="text-gray-400 mt-6 max-w-2xl mx-auto">Materi: Bab 1-5 | Waktu: 90 Menit | Total Soal: 25 (20 PG + 5 Essay)</p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+        
+        <!-- Instructions -->
+        <section class="glass-panel rounded-2xl p-8 mb-12 shadow-xl">
+            <h3 class="font-serif text-2xl font-bold text-luxury-green mb-4 flex items-center gap-3">
+                <svg class="w-8 h-8 text-luxury-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                Petunjuk Pengerjaan
+            </h3>
+            <div class="space-y-3 text-gray-700">
+                <p class="flex items-start gap-2">
+                    <span class="text-luxury-gold font-bold">1.</span>
+                    <span>Bacalah setiap narasi/kasus dengan teliti sebelum menjawab pertanyaan.</span>
+                </p>
+                <p class="flex items-start gap-2">
+                    <span class="text-luxury-gold font-bold">2.</span>
+                    <span>Pilihlah <strong>satu jawaban yang paling tepat</strong> dari lima opsi yang tersedia (A-E).</span>
+                </p>
+                <p class="flex items-start gap-2">
+                    <span class="text-luxury-gold font-bold">3.</span>
+                    <span>Untuk soal essay, jawablah dengan lengkap dan terstruktur menggunakan bahasa Indonesia atau Bahasa Arab.</span>
+                </p>
+                <p class="flex items-start gap-2">
+                    <span class="text-luxury-gold font-bold">4.</span>
+                    <span>Soal pilihan ganda berbobot <strong>60%</strong> (masing-masing 3 poin) dan essay <strong>40%</strong> (masing-masing 8 poin).</span>
+                </p>
+            </div>
+        </section>
+
+        <!-- ============================================ -->
+        <!-- BAGIAN A: PILIHAN GANDA HOTS (20 SOAL) -->
+        <!-- ============================================ -->
+        <section class="mb-16">
+            <h2 class="font-serif text-3xl font-bold text-luxury-green mb-4 text-center">
+                BAGIAN A: Pilihan Ganda
+            </h2>
+            <p class="text-center text-gray-600 mb-2">(20 Soal × 3 poin = 60 poin)</p>
+            <p class="text-center text-gray-500 italic mb-8">Analisis narasi berikut dan pilih jawaban yang paling tepat</p>
+
+            <div class="space-y-8">
+
+                <!-- Soal 1 -->
+                <div class="question-card glass-panel rounded-xl p-6 shadow-lg">
+                    <div class="flex items-start gap-4 mb-4">
+                        <span class="flex-shrink-0 w-10 h-10 rounded-full bg-luxury-gold text-luxury-dark flex items-center justify-center font-bold">1</span>
+                        <div class="flex-1">
+                            <p class="text-gray-800 leading-relaxed mb-4">
+                                <strong>Kasus:</strong> Pak Ahmad adalah petani kopi di Desa Kepala Curup. Selama ini ia hanya menjual biji kopi mentah (green bean) dengan harga rendah. Setelah mengikuti pelatihan dari dinas pertanian, ia mulai mengolah kopinya menjadi kopi bubuk kemasan premium dengan merek sendiri. Kini pendapatan keluarganya meningkat 3 kali lipat.
+                            </p>
+                            <p class="font-semibold text-luxury-green mb-3">Berdasarkan kasus di atas, sektor perekonomian mana yang paling tepat menggambarkan transformasi yang dilakukan Pak Ahmad?</p>
+                            <div class="space-y-2">
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q1" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span>A. Pertanian saja, karena ia tetap petani kopi</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q1" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span>B. Industri pengolahan, karena ia mengubah bahan mentah menjadi produk bernilai tambah</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q1" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span>C. Perdagangan besar, karena ia menjual dalam jumlah banyak</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q1" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span>D. Jasa keuangan, karena ia mendapat pelatihan</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q1" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span>E. Akomodasi dan makan minum, karena kopi untuk wisatawan</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Soal 2 -->
+                <div class="question-card glass-panel rounded-xl p-6 shadow-lg">
+                    <div class="flex items-start gap-4 mb-4">
+                        <span class="flex-shrink-0 w-10 h-10 rounded-full bg-luxury-gold text-luxury-dark flex items-center justify-center font-bold">2</span>
+                        <div class="flex-1">
+                            <p class="text-gray-800 leading-relaxed mb-4">
+                                <strong>Narasi:</strong> Pemerintah Rejang Lebong sedang mengembangkan kawasan wisata Danau Tuo. Untuk mendukung hal ini, dibangun hotel-hotel baru, restoran yang menyajikan kuliner lokal, dan akses transportasi yang lebih baik. Namun, banyak wisatawan mengeluh karena sulit menemukan ATM dan layanan perbankan di sekitar kawasan wisata.
+                            </p>
+                            <p class="font-semibold text-luxury-green mb-3">Sektor perekonomian mana yang perlu ditingkatkan untuk menyelesaikan masalah wisatawan tersebut?</p>
+                            <div class="space-y-2">
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q2" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span>A. Pertanian dan perikanan</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q2" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span>B. Industri pengolahan</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q2" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span>C. Jasa keuangan dan asuransi</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q2" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span>D. Konstruksi dan real estat</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q2" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span>E. Informasi dan komunikasi</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Soal 3 -->
+                <div class="question-card glass-panel rounded-xl p-6 shadow-lg">
+                    <div class="flex items-start gap-4 mb-4">
+                        <span class="flex-shrink-0 w-10 h-10 rounded-full bg-luxury-gold text-luxury-dark flex items-center justify-center font-bold">3</span>
+                        <div class="flex-1">
+                            <p class="text-gray-800 leading-relaxed mb-4">
+                                <strong>Kasus:</strong> Bu Siti memiliki warung makan di Pasar Curup yang menjual pendelet (makanan khas Rejang). Ia ingin memperluas usahanya dengan membuka cabang di Bengkulu. Namun, ia khawatir tentang risiko kebakaran dan kecelakaan kerja karyawan. Seorang agen menyarankan Bu Siti untuk mengambil paket perlindungan usaha.
+                            </p>
+                            <p class="font-semibold text-luxury-green mb-3">Dalam bahasa Arab, istilah untuk "asuransi" yang disarankan agen tersebut adalah...</p>
+                            <div class="space-y-2">
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q3" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span class="font-arabic text-lg">أ. التَّمْوِيلُ</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q3" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span class="font-arabic text-lg">ب. التَّأْمِينُ</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q3" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span class="font-arabic text-lg">ج. الِاسْتِثْمَارُ</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q3" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span class="font-arabic text-lg">د. الْقَرْضُ</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q3" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span class="font-arabic text-lg">هـ. التَّعَاوُنِيَّةُ</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Soal 4 -->
+                <div class="question-card glass-panel rounded-xl p-6 shadow-lg">
+                    <div class="flex items-start gap-4 mb-4">
+                        <span class="flex-shrink-0 w-10 h-10 rounded-full bg-luxury-gold text-luxury-dark flex items-center justify-center font-bold">4</span>
+                        <div class="flex-1">
+                            <p class="text-gray-800 leading-relaxed mb-4">
+                                <strong>Narasi:</strong> Sebuah perusahaan mebel di Curup mengekspor furnitur kayu ke luar negeri. Untuk mengirimkan produknya, mereka menggunakan jasa truk besar yang mengangkut barang melalui jalur lintas Sumatera. Namun, sering terjadi keterlambatan karena kondisi jalan yang rusak dan proses bongkar muat yang tidak efisien.
+                            </p>
+                            <p class="font-semibold text-luxury-green mb-3">Sektor perekonomian mana yang mengalami masalah dalam kasus di atas?</p>
+                            <div class="space-y-2">
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q4" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span>A. Industri pengolahan</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q4" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span>B. Perdagangan eceran</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q4" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span>C. Transportasi dan pergudangan</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q4" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span>D. Konstruksi dan real estat</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q4" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span>E. Reparasi kendaraan</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Soal 5 -->
+                <div class="question-card glass-panel rounded-xl p-6 shadow-lg">
+                    <div class="flex items-start gap-4 mb-4">
+                        <span class="flex-shrink-0 w-10 h-10 rounded-full bg-luxury-gold text-luxury-dark flex items-center justify-center font-bold">5</span>
+                        <div class="flex-1">
+                            <p class="text-gray-800 leading-relaxed mb-4">
+                                <strong>Kasus:</strong> Kelompok tani di Kecamatan Bermani Ulu ingin meningkatkan hasil panen sayur mereka. Mereka mengajukan pinjaman modal ke koperasi untuk membeli bibit unggul dan sistem irigasi modern. Koperasi menyetujui pinjaman dengan bunga rendah karena kelompok tani memiliki rencana bisnis yang jelas.
+                            </p>
+                            <p class="font-semibold text-luxury-green mb-3">Peran koperasi dalam kasus di atas termasuk dalam sektor...</p>
+                            <div class="space-y-2">
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q5" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span>A. Pertanian langsung</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q5" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span>B. Jasa keuangan dan asuransi</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q5" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span>C. Perdagangan besar</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q5" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span>D. Industri pengolahan</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q5" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span>E. Jasa pendidikan</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Soal 6 -->
+                <div class="question-card glass-panel rounded-xl p-6 shadow-lg">
+                    <div class="flex items-start gap-4 mb-4">
+                        <span class="flex-shrink-0 w-10 h-10 rounded-full bg-luxury-gold text-luxury-dark flex items-center justify-center font-bold">6</span>
+                        <div class="flex-1">
+                            <p class="text-gray-800 leading-relaxed mb-4">
+                                <strong>Narasi:</strong> Seorang wisatawan dari Jakarta menginap di homestay di daerah Air Terjun Bidadari. Ia memesan makanan melalui aplikasi online dan membayar dengan QRIS. Setelah makan, ia ingin membeli oleh-oleh gula aren di toko terdekat.
+                            </p>
+                            <p class="font-semibold text-luxury-green mb-3">Sektor perekonomian mana saja yang terlibat dalam aktivitas wisatawan tersebut?</p>
+                            <div class="space-y-2">
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q6" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span>A. Akomodasi, informasi & komunikasi, perdagangan eceran</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q6" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span>B. Pertanian, industri pengolahan, transportasi</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q6" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span>C. Jasa keuangan, konstruksi, kesehatan</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q6" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span>D. Pendidikan, perdagangan besar, reparasi</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q6" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span>E. Kehutanan, perikanan, akomodasi</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Soal 7 -->
+                <div class="question-card glass-panel rounded-xl p-6 shadow-lg">
+                    <div class="flex items-start gap-4 mb-4">
+                        <span class="flex-shrink-0 w-10 h-10 rounded-full bg-luxury-gold text-luxury-dark flex items-center justify-center font-bold">7</span>
+                        <div class="flex-1">
+                            <p class="text-gray-800 leading-relaxed mb-4">
+                                <strong>Kasus:</strong> Pak Hasan memiliki bengkel motor di Jalan Lintas Curup-Lubuk Linggau. Setiap hari ia melayani 10-15 motor yang perlu servis. Ia juga menjual spare part asli dan palsu. Suatu hari, seorang pelanggan komplain karena motor yang baru diservis mogok lagi setelah 2 hari.
+                            </p>
+                            <p class="font-semibold text-luxury-green mb-3">Dalam bahasa Arab, istilah untuk "bengkel reparasi" yang dimiliki Pak Hasan adalah...</p>
+                            <div class="space-y-2">
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q7" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span class="font-arabic text-lg">أ. الْمَتَجَرُ</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q7" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span class="font-arabic text-lg">ب. وَرْشَةُ الْإِصْلَاحِ</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q7" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span class="font-arabic text-lg">ج. الْمُسْتَوْدَعُ</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q7" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span class="font-arabic text-lg">د. الْمَصْنَعُ</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q7" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span class="font-arabic text-lg">هـ. الْمَكْتَبُ</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Soal 8 -->
+                <div class="question-card glass-panel rounded-xl p-6 shadow-lg">
+                    <div class="flex items-start gap-4 mb-4">
+                        <span class="flex-shrink-0 w-10 h-10 rounded-full bg-luxury-gold text-luxury-dark flex items-center justify-center font-bold">8</span>
+                        <div class="flex-1">
+                            <p class="text-gray-800 leading-relaxed mb-4">
+                                <strong>Narasi:</strong> Dinas Pertanian Rejang Lebong mencatat bahwa produksi kopi tahun ini meningkat 20%. Namun, harga jual kopi justru turun karena banyak petani yang menjual langsung ke tengkulak tanpa melalui proses pengolahan. Pemerintah menyarankan petani untuk membentuk koperasi dan membangun unit pengolahan kopi bersama.
+                            </p>
+                            <p class="font-semibold text-luxury-green mb-3">Solusi yang disarankan pemerintah bertujuan untuk mengintegrasikan sektor...</p>
+                            <div class="space-y-2">
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q8" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span>A. Pertanian dengan jasa keuangan</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q8" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span>B. Pertanian dengan industri pengolahan dan jasa keuangan</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q8" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span>C. Perdagangan besar dengan transportasi</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q8" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span>D. Akomodasi dengan informasi dan komunikasi</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q8" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span>E. Kehutanan dengan konstruksi</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Soal 9 -->
+                <div class="question-card glass-panel rounded-xl p-6 shadow-lg">
+                    <div class="flex items-start gap-4 mb-4">
+                        <span class="flex-shrink-0 w-10 h-10 rounded-full bg-luxury-gold text-luxury-dark flex items-center justify-center font-bold">9</span>
+                        <div class="flex-1">
+                            <p class="text-gray-800 leading-relaxed mb-4">
+                                <strong>Kasus:</strong> Sebuah keluarga dari Padang ingin berlibur ke Rejang Lebong selama 3 hari. Mereka memesan hotel melalui aplikasi, menyewa mobil untuk transportasi, dan mengunjungi beberapa objek wisata. Selama di Rejang Lebong, mereka juga membeli asuransi perjalanan untuk perlindungan selama liburan.
+                            </p>
+                            <p class="font-semibold text-luxury-green mb-3">Berapa banyak sektor perekonomian yang terlibat dalam aktivitas keluarga tersebut?</p>
+                            <div class="space-y-2">
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q9" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span>A. 2 sektor</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q9" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span>B. 3 sektor</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q9" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span>C. 4 sektor</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q9" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span>D. 5 sektor (akomodasi, transportasi, asuransi, informasi/digital, makan minum)</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q9" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span>E. 6 sektor</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Soal 10 -->
+                <div class="question-card glass-panel rounded-xl p-6 shadow-lg">
+                    <div class="flex items-start gap-4 mb-4">
+                        <span class="flex-shrink-0 w-10 h-10 rounded-full bg-luxury-gold text-luxury-dark flex items-center justify-center font-bold">10</span>
+                        <div class="flex-1">
+                            <p class="text-gray-800 leading-relaxed mb-4">
+                                <strong>Narasi:</strong> Pemerintah Rejang Lebong sedang membangun gedung serbaguna dan memperbaiki jalan-jalan di kawasan pusat kota. Proyek ini membutuhkan banyak material bangunan dan tenaga kerja. Setelah selesai, gedung tersebut akan disewakan untuk berbagai acara dan kegiatan usaha.
+                            </p>
+                            <p class="font-semibold text-luxury-green mb-3">Dalam bahasa Arab, istilah untuk "konstruksi" yang menggambarkan kegiatan pembangunan tersebut adalah...</p>
+                            <div class="space-y-2">
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q10" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span class="font-arabic text-lg">أ. الزِّرَاعَةُ</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q10" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span class="font-arabic text-lg">ب. الصِّنَاعَةُ</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q10" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span class="font-arabic text-lg">ج. الْبِنَاءُ</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q10" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span class="font-arabic text-lg">د. التِّجَارَةُ</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q10" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span class="font-arabic text-lg">هـ. النَّقْلُ</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Soal 11 -->
+                <div class="question-card glass-panel rounded-xl p-6 shadow-lg">
+                    <div class="flex items-start gap-4 mb-4">
+                        <span class="flex-shrink-0 w-10 h-10 rounded-full bg-luxury-gold text-luxury-dark flex items-center justify-center font-bold">11</span>
+                        <div class="flex-1">
+                            <p class="text-gray-800 leading-relaxed mb-4">
+                                <strong>Kasus:</strong> Bu Rina adalah pengrajin gula aren di Desa Padang Ulak Tuding. Ia memproduksi gula aren tradisional dalam bentuk cetak. Untuk meningkatkan nilai jual, ia bekerja sama dengan sebuah startup untuk mengemas gula arennya dalam bentuk bubuk (gula semut) dengan kemasan modern dan menjualnya secara online ke luar daerah.
+                            </p>
+                            <p class="font-semibold text-luxury-green mb-3">Konsep yang diterapkan Bu Rina dalam kasus di atas paling tepat disebut...</p>
+                            <div class="space-y-2">
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q11" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span>A. Diversifikasi produk melalui integrasi pertanian, industri pengolahan, dan perdagangan digital</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q11" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span>B. Monopoli pasar lokal gula aren</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q11" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span>C. Substitusi produk impor dengan produk lokal</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q11" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span>D. Sentralisasi produksi di satu lokasi</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q11" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span>E. Nasionalisasi industri gula aren</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Soal 12 -->
+                <div class="question-card glass-panel rounded-xl p-6 shadow-lg">
+                    <div class="flex items-start gap-4 mb-4">
+                        <span class="flex-shrink-0 w-10 h-10 rounded-full bg-luxury-gold text-luxury-dark flex items-center justify-center font-bold">12</span>
+                        <div class="flex-1">
+                            <p class="text-gray-800 leading-relaxed mb-4">
+                                <strong>Narasi:</strong> Dalam teks Bab 3 disebutkan bahwa sektor industri pengolahan di Rejang Lebong mengubah "المَوَادِّ الْخَامِّ" menjadi "مُنْتَجَاتٍ ذَاتِ قِيمَةٍ مُضَافَةٍ عَالِيَةٍ". 
+                            </p>
+                            <p class="font-semibold text-luxury-green mb-3">Makna konsep "الْقِيمَةُ الْمُضَافَة" dalam konteks ekonomi adalah...</p>
+                            <div class="space-y-2">
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q12" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span class="font-arabic text-lg">أ. السِّعْرُ الْأَصْلِيُّ لِلْمَوَادِّ الْخَامِّ</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q12" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span class="font-arabic text-lg">ب. الزِّيَادَةُ فِي قِيمَةِ الْمُنْتَجِ بَعْدَ عَمَلِيَّةِ التَّحْوِيلِ</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q12" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span class="font-arabic text-lg">ج. الضَّرَرُ الَّذِي يَلْحَقُ بِالْبِيئَةِ</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q12" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span class="font-arabic text-lg">د. الضَّرِيبَةُ الَّتِي تُدْفَعُ لِلْحُكُومَةِ</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q12" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span class="font-arabic text-lg">هـ. الْخَسَارَةُ النَّاتِجَةُ عَنِ التِّجَارَةِ</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Soal 13 -->
+                <div class="question-card glass-panel rounded-xl p-6 shadow-lg">
+                    <div class="flex items-start gap-4 mb-4">
+                        <span class="flex-shrink-0 w-10 h-10 rounded-full bg-luxury-gold text-luxury-dark flex items-center justify-center font-bold">13</span>
+                        <div class="flex-1">
+                            <p class="text-gray-800 leading-relaxed mb-4">
+                                <strong>Kasus:</strong> Sebuah UMKM kopi di Curup mengalami penurunan penjualan di toko fisik selama pandemi. Pemiliknya kemudian membuat akun Instagram, bekerja sama dengan ojek online untuk pengiriman, dan menerima pembayaran digital. Penjualannya kembali meningkat bahkan melebihi masa sebelum pandemi.
+                            </p>
+                            <p class="font-semibold text-luxury-green mb-3">Transformasi digital yang dilakukan UMKM tersebut mengintegrasikan sektor...</p>
+                            <div class="space-y-2">
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q13" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span>A. Perdagangan eceran, informasi & komunikasi, dan jasa keuangan digital</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q13" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span>B. Pertanian dan kehutanan</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q13" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span>C. Konstruksi dan real estat</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q13" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span>D. Jasa kesehatan dan sosial</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q13" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span>E. Jasa pendidikan saja</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Soal 14 -->
+                <div class="question-card glass-panel rounded-xl p-6 shadow-lg">
+                    <div class="flex items-start gap-4 mb-4">
+                        <span class="flex-shrink-0 w-10 h-10 rounded-full bg-luxury-gold text-luxury-dark flex items-center justify-center font-bold">14</span>
+                        <div class="flex-1">
+                            <p class="text-gray-800 leading-relaxed mb-4">
+                                <strong>Narasi:</strong> Pasar Tradisional Curup menghadapi persaingan ketat dengan minimarket modern dan marketplace online. Banyak pedagang tradisional yang kehilangan pelanggan. Pemerintah daerah berencana merenovasi pasar dengan konsep "pasar wisata" yang memadukan aktivitas jual-beli dengan pengalaman budaya Rejang.
+                            </p>
+                            <p class="font-semibold text-luxury-green mb-3">Strategi yang direncanakan pemerintah tersebut merupakan bentuk integrasi antara sektor...</p>
+                            <div class="space-y-2">
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q14" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span>A. Perdagangan eceran dengan akomodasi & makan minum (wisata)</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q14" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span>B. Pertanian dengan jasa keuangan</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q14" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span>C. Konstruksi dengan kehutanan</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q14" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span>D. Perikanan dengan transportasi</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q14" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span>E. Industri pengolahan dengan asuransi</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Soal 15 -->
+                <div class="question-card glass-panel rounded-xl p-6 shadow-lg">
+                    <div class="flex items-start gap-4 mb-4">
+                        <span class="flex-shrink-0 w-10 h-10 rounded-full bg-luxury-gold text-luxury-dark flex items-center justify-center font-bold">15</span>
+                        <div class="flex-1">
+                            <p class="text-gray-800 leading-relaxed mb-4">
+                                <strong>Kasus:</strong> Petani hortikultura di Kecamatan Kota Padang sering mengalami gagal panen akibat cuaca ekstrem. Mereka kehilangan modal dan tidak bisa menanam kembali. Seorang penyuluh pertanian menyarankan mereka untuk mengikuti program asuransi usaha tani yang disubsidi pemerintah.
+                            </p>
+                            <p class="font-semibold text-luxury-green mb-3">Manfaat utama program asuransi usaha tani dalam kasus tersebut adalah...</p>
+                            <div class="space-y-2">
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q15" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span>A. Meningkatkan hasil panen secara langsung</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q15" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span>B. Memberikan perlindungan finansial dan mitigasi risiko gagal panen</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q15" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span>C. Menghilangkan ketergantungan pada cuaca</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q15" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span>D. Menjamin harga jual hasil panen tetap tinggi</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q15" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span>E. Mengubah pola tanam menjadi lebih modern</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Soal 16 -->
+                <div class="question-card glass-panel rounded-xl p-6 shadow-lg">
+                    <div class="flex items-start gap-4 mb-4">
+                        <span class="flex-shrink-0 w-10 h-10 rounded-full bg-luxury-gold text-luxury-dark flex items-center justify-center font-bold">16</span>
+                        <div class="flex-1">
+                            <p class="text-gray-800 leading-relaxed mb-4">
+                                <strong>Narasi:</strong> Dalam teks Bab 4 disebutkan bahwa "تِجَارَةُ التَّجْزِئَةِ" di Rejang Lebong meliputi pasar tradisional, toko modern, dan warung kecil yang menjual barang konsumsi langsung kepada warga.
+                            </p>
+                            <p class="font-semibold text-luxury-green mb-3">Padanan istilah "تِجَارَةُ التَّجْزِئَةِ" dalam bahasa Indonesia yang paling tepat adalah...</p>
+                            <div class="space-y-2">
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q16" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span>A. Perdagangan besar</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q16" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span>B. Perdagangan eceran / retail</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q16" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span>C. Perdagangan internasional</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q16" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span>D. Perdagangan barter</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q16" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span>E. Perdagangan elektronik</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Soal 17 -->
+                <div class="question-card glass-panel rounded-xl p-6 shadow-lg">
+                    <div class="flex items-start gap-4 mb-4">
+                        <span class="flex-shrink-0 w-10 h-10 rounded-full bg-luxury-gold text-luxury-dark flex items-center justify-center font-bold">17</span>
+                        <div class="flex-1">
+                            <p class="text-gray-800 leading-relaxed mb-4">
+                                <strong>Kasus:</strong> Perhatikan rantai pasok berikut: Petani kentang di Sindang Kelingi → Tengkulak di Pasar Curup → Pedagang grosir → Pedagang eceran → Konsumen akhir. Setiap perantara menambah margin keuntungan, sehingga harga di tingkat konsumen jauh lebih tinggi dari harga di tingkat petani.
+                            </p>
+                            <p class="font-semibold text-luxury-green mb-3">Analisis yang paling tepat untuk kasus rantai pasok tersebut adalah...</p>
+                            <div class="space-y-2">
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q17" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span>A. Petani harus menjual langsung ke konsumen tanpa perantara</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q17" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span>B. Integrasi sektor pertanian dengan perdagangan besar/eceran perlu diperkuat agar petani mendapat bagian nilai tambah yang lebih adil</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q17" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span>C. Tengkulak harus dihapuskan dari sistem perdagangan</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q17" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span>D. Pemerintah harus menetapkan harga tetap untuk semua komoditas</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q17" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span>E. Konsumen harus membeli langsung dari petani</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Soal 18 -->
+                <div class="question-card glass-panel rounded-xl p-6 shadow-lg">
+                    <div class="flex items-start gap-4 mb-4">
+                        <span class="flex-shrink-0 w-10 h-10 rounded-full bg-luxury-gold text-luxury-dark flex items-center justify-center font-bold">18</span>
+                        <div class="flex-1">
+                            <p class="text-gray-800 leading-relaxed mb-4">
+                                <strong>Narasi:</strong> Menurut Bab 5, salah satu upaya pemerintah dan lembaga keuangan di Rejang Lebong adalah meningkatkan "الشُّمُولِ الْمَالِيِّ" dan "الثَّقَافَةِ الِادِّخَارِيَّة" di masyarakat, termasuk di pedesaan.
+                            </p>
+                            <p class="font-semibold text-luxury-green mb-3">Dampak positif dari peningkatan inklusi keuangan dan budaya menabung bagi masyarakat pedesaan adalah...</p>
+                            <div class="space-y-2">
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q18" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span>A. Masyarakat menjadi konsumtif</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q18" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span>B. Meningkatnya ketergantungan pada rentenir</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q18" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span>C. Terciptanya kemandirian finansial dan ketahanan ekonomi rumah tangga</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q18" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span>D. Berkurangnya akses terhadap layanan perbankan</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q18" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span>E. Menurunnya kualitas hidup masyarakat</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Soal 19 -->
+                <div class="question-card glass-panel rounded-xl p-6 shadow-lg">
+                    <div class="flex items-start gap-4 mb-4">
+                        <span class="flex-shrink-0 w-10 h-10 rounded-full bg-luxury-gold text-luxury-dark flex items-center justify-center font-bold">19</span>
+                        <div class="flex-1">
+                            <p class="text-gray-800 leading-relaxed mb-4">
+                                <strong>Kasus:</strong> Koperasi Simpan Pinjam "Sumber Rejeki" di Curup memberikan pinjaman dengan bunga rendah kepada anggota yang mayoritas pedagang pasar. Selain itu, koperasi juga menyediakan pelatihan manajemen usaha dan membantu pemasaran produk anggota.
+                            </p>
+                            <p class="font-semibold text-luxury-green mb-3">Dalam bahasa Arab, lembaga seperti koperasi tersebut disebut...</p>
+                            <div class="space-y-2">
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q19" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span class="font-arabic text-lg">أ. الْبَنْكُ</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q19" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span class="font-arabic text-lg">ب. التَّعَاوُنِيَّةُ</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q19" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span class="font-arabic text-lg">ج. شَرِكَةُ التَّأْمِينِ</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q19" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span class="font-arabic text-lg">د. الْمَصْرِفُ الْإِسْلَامِيُّ</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q19" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span class="font-arabic text-lg">هـ. الْبُرْسَةُ</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Soal 20 -->
+                <div class="question-card glass-panel rounded-xl p-6 shadow-lg">
+                    <div class="flex items-start gap-4 mb-4">
+                        <span class="flex-shrink-0 w-10 h-10 rounded-full bg-luxury-gold text-luxury-dark flex items-center justify-center font-bold">20</span>
+                        <div class="flex-1">
+                            <p class="text-gray-800 leading-relaxed mb-4">
+                                <strong>Narasi:</strong> Rejang Lebong memiliki potensi ekonomi yang tersebar di 10 sektor. Untuk mencapai pertumbuhan ekonomi yang berkelanjutan, diperlukan sinergi antar sektor. Sebagai contoh, sektor pertanian menyediakan bahan baku, industri pengolahan menambah nilai, jasa keuangan membiayai, perdagangan mendistribusikan, transportasi mengangkut, dan akomodasi-makan minum mendukung wisatawan yang ingin melihat proses produksi.
+                            </p>
+                            <p class="font-semibold text-luxury-green mb-3">Kesimpulan yang paling tepat dari narasi di atas adalah...</p>
+                            <div class="space-y-2">
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q20" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span>A. Setiap sektor harus berdiri sendiri tanpa ketergantungan</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q20" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span>B. Hanya sektor pertanian yang penting bagi Rejang Lebong</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q20" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span>C. Pertumbuhan ekonomi berkelanjutan tercapai melalui integrasi dan sinergi antar berbagai sektor perekonomian</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q20" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span>D. Sektor jasa lebih penting daripada sektor riil</span>
+                                </label>
+                                <label class="flex items-start gap-3 p-3 rounded-lg hover:bg-luxury-gold/10 cursor-pointer transition-colors">
+                                    <input type="radio" name="q20" class="mt-1 accent-luxury-gold w-4 h-4">
+                                    <span>E. Pembangunan hanya fokus pada infrastruktur fisik</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Tombol Kunci Jawaban PG -->
+        <div class="mb-16">
+            <button onclick="toggleKunciPG()" class="w-full py-4 bg-luxury-gold text-luxury-dark font-bold rounded-lg hover:bg-luxury-goldlight transition-colors flex items-center justify-center gap-2 shadow-lg">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"></path></svg>
+                Lihat Kunci Jawaban Pilihan Ganda (Soal 1-20)
+            </button>
+            
+            <div id="kunciPG" class="hidden mt-6 bg-luxury-dark p-8 rounded-lg border border-luxury-gold/30 animate-fade-in">
+                <h5 class="font-bold text-luxury-gold mb-4 text-xl">Kunci Jawaban Pilihan Ganda:</h5>
+                <div class="grid grid-cols-2 md:grid-cols-5 gap-4 text-white">
+                    <div class="bg-luxury-green/30 p-3 rounded text-center"><strong>1.</strong> B</div>
+                    <div class="bg-luxury-green/30 p-3 rounded text-center"><strong>2.</strong> C</div>
+                    <div class="bg-luxury-green/30 p-3 rounded text-center"><strong>3.</strong> B</div>
+                    <div class="bg-luxury-green/30 p-3 rounded text-center"><strong>4.</strong> C</div>
+                    <div class="bg-luxury-green/30 p-3 rounded text-center"><strong>5.</strong> B</div>
+                    <div class="bg-luxury-green/30 p-3 rounded text-center"><strong>6.</strong> A</div>
+                    <div class="bg-luxury-green/30 p-3 rounded text-center"><strong>7.</strong> B</div>
+                    <div class="bg-luxury-green/30 p-3 rounded text-center"><strong>8.</strong> B</div>
+                    <div class="bg-luxury-green/30 p-3 rounded text-center"><strong>9.</strong> D</div>
+                    <div class="bg-luxury-green/30 p-3 rounded text-center"><strong>10.</strong> C</div>
+                    <div class="bg-luxury-green/30 p-3 rounded text-center"><strong>11.</strong> A</div>
+                    <div class="bg-luxury-green/30 p-3 rounded text-center"><strong>12.</strong> B</div>
+                    <div class="bg-luxury-green/30 p-3 rounded text-center"><strong>13.</strong> A</div>
+                    <div class="bg-luxury-green/30 p-3 rounded text-center"><strong>14.</strong> A</div>
+                    <div class="bg-luxury-green/30 p-3 rounded text-center"><strong>15.</strong> B</div>
+                    <div class="bg-luxury-green/30 p-3 rounded text-center"><strong>16.</strong> B</div>
+                    <div class="bg-luxury-green/30 p-3 rounded text-center"><strong>17.</strong> B</div>
+                    <div class="bg-luxury-green/30 p-3 rounded text-center"><strong>18.</strong> C</div>
+                    <div class="bg-luxury-green/30 p-3 rounded text-center"><strong>19.</strong> B</div>
+                    <div class="bg-luxury-green/30 p-3 rounded text-center"><strong>20.</strong> C</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ============================================ -->
+        <!-- BAGIAN B: ESSAY (5 SOAL) -->
+        <!-- ============================================ -->
+        <section class="mb-16">
+            <h2 class="font-serif text-3xl font-bold text-luxury-green mb-4 text-center">
+                BAGIAN B: Essay
+            </h2>
+            <p class="text-center text-gray-600 mb-2">(5 Soal × 8 poin = 40 poin)</p>
+            <p class="text-center text-gray-500 italic mb-8">Jawablah pertanyaan berikut dengan lengkap dan terstruktur</p>
+
+            <div class="space-y-8">
+
+                <!-- Essay 1 -->
+                <div class="question-card glass-panel rounded-xl p-6 shadow-lg">
+                    <div class="flex items-start gap-4 mb-4">
+                        <span class="flex-shrink-0 w-10 h-10 rounded-full bg-luxury-green text-white flex items-center justify-center font-bold">E1</span>
+                        <div class="flex-1">
+                            <p class="text-gray-800 leading-relaxed mb-4">
+                                <strong>Analisis Integrasi Sektor:</strong> Pak Budi adalah petani kopi di Rejang Lebong. Ia ingin meningkatkan pendapatannya secara signifikan. Berdasarkan pemahaman Anda tentang Bab 1 (Pertanian) dan Bab 3 (Industri Pengolahan), rancanglah sebuah strategi integrasi yang dapat dilakukan Pak Budi! Jelaskan minimal 3 langkah konkret dan sektor-sektor apa saja yang terlibat dalam strategi tersebut!
+                            </p>
+                            <textarea class="w-full essay-box bg-luxury-cream border-2 border-luxury-gold/30 rounded-lg focus:border-luxury-gold outline-none p-4 text-gray-700" placeholder="Tulis jawaban Anda di sini..."></textarea>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Essay 2 -->
+                <div class="question-card glass-panel rounded-xl p-6 shadow-lg">
+                    <div class="flex items-start gap-4 mb-4">
+                        <span class="flex-shrink-0 w-10 h-10 rounded-full bg-luxury-green text-white flex items-center justify-center font-bold">E2</span>
+                        <div class="flex-1">
+                            <p class="text-gray-800 leading-relaxed mb-4">
+                                <strong>Evaluasi Peran Jasa Keuangan:</strong> Berdasarkan Bab 5, jelaskan peran strategis sektor jasa keuangan dan asuransi dalam mendukung perkembangan UMKM di Rejang Lebong! Berikan minimal 3 contoh konkret layanan yang dapat diberikan, serta analisis manfaat dan risikonya bagi pelaku UMKM!
+                            </p>
+                            <textarea class="w-full essay-box bg-luxury-cream border-2 border-luxury-gold/30 rounded-lg focus:border-luxury-gold outline-none p-4 text-gray-700" placeholder="Tulis jawaban Anda di sini..."></textarea>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Essay 3 -->
+                <div class="question-card glass-panel rounded-xl p-6 shadow-lg">
+                    <div class="flex items-start gap-4 mb-4">
+                        <span class="flex-shrink-0 w-10 h-10 rounded-full bg-luxury-green text-white flex items-center justify-center font-bold">E3</span>
+                        <div class="flex-1">
+                            <p class="text-gray-800 leading-relaxed mb-4">
+                                <strong>Analisis Transformasi Digital:</strong> Berdasarkan Bab 4, perdagangan eceran di Rejang Lebong mengalami transformasi dengan masuknya e-commerce dan pembayaran digital. Analisislah dampak positif dan negatif dari transformasi ini terhadap pedagang tradisional di Pasar Curup! Berikan solusi yang dapat ditawarkan untuk meminimalkan dampak negatif!
+                            </p>
+                            <textarea class="w-full essay-box bg-luxury-cream border-2 border-luxury-gold/30 rounded-lg focus:border-luxury-gold outline-none p-4 text-gray-700" placeholder="Tulis jawaban Anda di sini..."></textarea>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Essay 4 -->
+                <div class="question-card glass-panel rounded-xl p-6 shadow-lg">
+                    <div class="flex items-start gap-4 mb-4">
+                        <span class="flex-shrink-0 w-10 h-10 rounded-full bg-luxury-green text-white flex items-center justify-center font-bold">E4</span>
+                        <div class="flex-1">
+                            <p class="text-gray-800 leading-relaxed mb-4">
+                                <strong>Perancangan Strategi Wisata:</strong> Pemerintah Rejang Lebong ingin mengembangkan desa wisata berbasis kopi. Berdasarkan pemahaman Anda tentang Bab 2 (Akomodasi & Makan Minum), rancanglah sebuah konsep desa wisata kopi yang mengintegrasikan minimal 4 sektor perekonomian! Jelaskan bagaimana setiap sektor berkontribusi dalam konsep tersebut!
+                            </p>
+                            <textarea class="w-full essay-box bg-luxury-cream border-2 border-luxury-gold/30 rounded-lg focus:border-luxury-gold outline-none p-4 text-gray-700" placeholder="Tulis jawaban Anda di sini..."></textarea>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Essay 5 -->
+                <div class="question-card glass-panel rounded-xl p-6 shadow-lg">
+                    <div class="flex items-start gap-4 mb-4">
+                        <span class="flex-shrink-0 w-10 h-10 rounded-full bg-luxury-green text-white flex items-center justify-center font-bold">E5</span>
+                        <div class="flex-1">
+                            <p class="text-gray-800 leading-relaxed mb-4">
+                                <strong>Terjemah dan Analisis Teks:</strong> Perhatikan teks Arab berikut yang merupakan inti sari dari Bab 1-5:
+                            </p>
+                            <div class="bg-luxury-gold/10 border border-luxury-gold/30 p-6 rounded-lg mb-4">
+                                <p class="font-arabic text-xl text-center text-luxury-dark dir-rtl leading-loose">
+                                    "يُمَثِّلُ التَّكَامُلُ بَيْنَ الْقِطَاعَاتِ الِاقْتِصَادِيَّةِ الْعَشَرَةِ قُوَّةً دَافِعَةً لِتَحْقِيقِ التَّنْمِيَةِ الْمُسْتَدَامَةِ فِي رِيجَانْغْ لِيبُونْغْ. فَمِنْ خِلَالِ الدَّعْمِ الْمُتَبَادَلِ بَيْنَ الزِّرَاعَةِ وَالصِّنَاعَةِ وَالتِّجَارَةِ وَالْخِدْمَاتِ الْمَالِيَّةِ، يُمْكِنُ بِنَاءُ اقْتِصَادٍ مَحَلِّيٍّ قَوِيٍّ يَنْعَكِسُ إيجَابِيًّا عَلَى رَفَاهِيَةِ الْمُجْتَمَعِ."
+                                </p>
+                            </div>
+                            <p class="text-gray-800 leading-relaxed mb-2">Tugas Anda:</p>
+                            <ol class="list-decimal list-inside space-y-1 text-gray-700 mb-4 ml-4">
+                                <li>Terjemahkan teks di atas ke dalam bahasa Indonesia dengan baik dan benar!</li>
+                                <li>Identifikasi 5 kosakata kunci (mufradat) dari teks tersebut beserta artinya!</li>
+                                <li>Jelaskan makna "التَّنْمِيَةِ الْمُسْتَدَامَةِ" dan kaitannya dengan 10 sektor perekonomian Rejang Lebong!</li>
+                            </ol>
+                            <textarea class="w-full essay-box bg-luxury-cream border-2 border-luxury-gold/30 rounded-lg focus:border-luxury-gold outline-none p-4 text-gray-700" placeholder="Tulis jawaban Anda di sini..."></textarea>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Tombol Kunci Jawaban Essay -->
+        <div class="mb-16">
+            <button onclick="toggleKunciEssay()" class="w-full py-4 bg-luxury-green text-white font-bold rounded-lg hover:bg-luxury-dark transition-colors flex items-center justify-center gap-2 shadow-lg">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"></path></svg>
+                Lihat Pedoman Jawaban Essay
+            </button>
+            
+            <div id="kunciEssay" class="hidden mt-6 bg-luxury-dark p-8 rounded-lg border border-luxury-gold/30 animate-fade-in text-white">
+                <h5 class="font-bold text-luxury-gold mb-6 text-xl">Pedoman Jawaban Essay:</h5>
+                
+                <div class="space-y-6 text-sm">
+                    <div class="border-b border-luxury-gold/20 pb-4">
+                        <h6 class="font-bold text-luxury-goldlight mb-2">E1 - Strategi Integrasi Pak Budi:</h6>
+                        <p class="text-gray-300">Jawaban ideal mencakup: (1) Mengolah biji kopi menjadi produk bernilai tambah (industri pengolahan) seperti kopi bubuk, kopi siap minum; (2) Membangun merek dan kemasan modern; (3) Memasarkan melalui e-commerce dan toko fisik (perdagangan); (4) Mengajukan modal ke koperasi/bank (jasa keuangan); (5) Menjual di kafe/wisata (akomodasi-makan minum). Sektor terlibat: pertanian, industri pengolahan, perdagangan, jasa keuangan, akomodasi.</p>
+                    </div>
+                    
+                    <div class="border-b border-luxury-gold/20 pb-4">
+                        <h6 class="font-bold text-luxury-goldlight mb-2">E2 - Peran Jasa Keuangan:</h6>
+                        <p class="text-gray-300">Contoh layanan: (1) Kredit usaha mikro (KUR) dari bank/koperasi; (2) Asuransi usaha untuk mitigasi risiko; (3) Pembayaran digital (QRIS) untuk mempermudah transaksi. Manfaat: akses modal, perlindungan risiko, efisiensi transaksi. Risiko: ketergantungan utang, beban bunga, risiko gagal bayar. Siswa harus menganalisis secara kritis.</p>
+                    </div>
+                    
+                    <div class="border-b border-luxury-gold/20 pb-4">
+                        <h6 class="font-bold text-luxury-goldlight mb-2">E3 - Transformasi Digital Pasar:</h6>
+                        <p class="text-gray-300">Dampak positif: jangkauan pasar lebih luas, efisiensi pembayaran, akses ke generasi muda. Dampak negatif: persaingan dengan marketplace besar, penurunan pengunjung fisik, kesenjangan digital pedagang tua. Solusi: pelatihan digital untuk pedagang, konsep "pasar wisata", integrasi online-offline (O2O), dukungan pemerintah untuk digitalisasi.</p>
+                    </div>
+                    
+                    <div class="border-b border-luxury-gold/20 pb-4">
+                        <h6 class="font-bold text-luxury-goldlight mb-2">E4 - Desa Wisata Kopi:</h6>
+                        <p class="text-gray-300">4 sektor yang diintegrasikan: (1) Pertanian - kebun kopi sebagai atraksi; (2) Industri pengolahan - demo proses roasting & brewing; (3) Akomodasi & makan minum - homestay dan kafe kopi; (4) Perdagangan eceran - toko oleh-oleh kopi; (5) Informasi & komunikasi - promosi via media sosial; (6) Transportasi - akses ke desa wisata. Siswa harus menjelaskan kontribusi masing-masing sektor.</p>
+                    </div>
+                    
+                    <div>
+                        <h6 class="font-bold text-luxury-goldlight mb-2">E5 - Terjemah & Analisis:</h6>
+                        <p class="text-gray-300 mb-2"><strong>Terjemahan:</strong> "Integrasi antara sepuluh sektor perekonomian merupakan kekuatan pendorong untuk mewujudkan pembangunan berkelanjutan di Rejang Lebong. Melalui dukungan timbal balik antara pertanian, industri, perdagangan, dan jasa keuangan, dapat dibangun ekonomi lokal yang kuat yang berdampak positif pada kesejahteraan masyarakat."</p>
+                        <p class="text-gray-300 mb-2"><strong>5 Kosakata Kunci:</strong> التَّكَامُلُ (integrasi), الْقِطَاعَاتِ الِاقْتِصَادِيَّةِ (sektor ekonomi), التَّنْمِيَةِ الْمُسْتَدَامَةِ (pembangunan berkelanjutan), الزِّرَاعَةِ (pertanian), الصِّنَاعَةِ (industri), التِّجَارَةِ (perdagangan), الْخِدْمَاتِ الْمَالِيَّةِ (jasa keuangan), الرَّفَاهِيَةِ (kesejahteraan).</p>
+                        <p class="text-gray-300"><strong>Makna التنمية المستدامة:</strong> Pembangunan yang memenuhi kebutuhan generasi sekarang tanpa mengorbankan kemampuan generasi mendatang. Kaitannya dengan 10 sektor: setiap sektor harus saling mendukung secara berkelanjutan - pertanian menyediakan bahan baku, industri mengolah, perdagangan mendistribusikan, jasa keuangan membiayai, dan seterusnya, sehingga tercipta ekosistem ekonomi yang resilien dan berkelanjutan.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Chapter Navigation -->
+        <div class="flex justify-between items-center mt-16 pt-8 border-t border-gray-300">
+            <a href="5.html" class="flex items-center gap-2 text-gray-500 hover:text-luxury-green transition-colors font-medium">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 17l-5-5m0 0l5-5m-5 5h12"></path></svg>
+                Bab Sebelumnya
+            </a>
+            <a href="7.html" class="flex items-center gap-2 bg-luxury-green text-white px-6 py-3 rounded-lg hover:bg-luxury-dark transition-colors font-medium shadow-lg shadow-luxury-green/30">
+                Bab Selanjutnya (Informasi & Komunikasi)
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+            </a>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-luxury-dark border-t border-luxury-gold/20 py-8 mt-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p class="text-gray-500 text-sm">© 2026 Resi Perdani Putri, S.Pd | Pembelajaran Bahasa Arab Berbasis Pilar Perekonomian di Rejang Lebong</p>
+        </div>
+    </footer>
+
+    <!-- Script for Interactive Test -->
+    <script>
+        function toggleKunciPG() {
+            const kunciDiv = document.getElementById('kunciPG');
+            if (kunciDiv.classList.contains('hidden')) {
+                kunciDiv.classList.remove('hidden');
+                kunciDiv.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+            } else {
+                kunciDiv.classList.add('hidden');
+            }
+        }
+        
+        function toggleKunciEssay() {
+            const kunciDiv = document.getElementById('kunciEssay');
+            if (kunciDiv.classList.contains('hidden')) {
+                kunciDiv.classList.remove('hidden');
+                kunciDiv.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+            } else {
+                kunciDiv.classList.add('hidden');
+            }
+        }
+    </script>
+</body>
+</html>

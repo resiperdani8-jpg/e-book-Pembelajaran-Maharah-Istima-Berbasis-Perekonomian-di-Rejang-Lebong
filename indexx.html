@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pembelajaran Bahasa Arab Maharah Qira'ah Berbasis Pilar Perekonomian di Rejang Lebong</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Playfair Display (Luxury Serif), Inter (Modern Sans), Amiri (Arabic) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Custom Config for Luxury Theme -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        luxury: {
+                            dark: '#0f172a',
+                            green: '#064e3b',
+                            gold: '#d4af37',
+                            goldlight: '#f3e5ab',
+                            cream: '#faf9f6',
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        sans: ['"Inter"', 'sans-serif'],
+                        arabic: ['"Amiri"', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        .gold-gradient-text {
+            background: linear-gradient(135deg, #d4af37 0%, #f3e5ab 50%, #d4af37 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .card-hover {
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .card-hover:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px -10px rgba(212, 175, 55, 0.3);
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+        }
+        /* Optimasi Foto Penulis - agar wajah pas di tengah lingkaran */
+        .author-photo img {
+            object-position: center 28%;
+            filter: saturate(0.95) contrast(1.05) brightness(1.02);
+        }
+    </style>
+</head>
+<body class="bg-luxury-cream text-luxury-dark font-sans antialiased">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-luxury-dark/90 backdrop-blur-md border-b border-luxury-gold/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0 flex items-center gap-3">
+                    <span class="font-serif text-2xl font-bold text-luxury-gold">Maharah Qira'ah</span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#beranda" class="text-gray-300 hover:text-luxury-gold transition-colors duration-300 text-sm uppercase tracking-widest">Beranda</a>
+                    <a href="#tentang" class="text-gray-300 hover:text-luxury-gold transition-colors duration-300 text-sm uppercase tracking-widest">Tentang Buku</a>
+                    <a href="#penulis" class="text-gray-300 hover:text-luxury-gold transition-colors duration-300 text-sm uppercase tracking-widest">Penulis</a>
+                    <a href="#daftar-bab" class="text-gray-300 hover:text-luxury-gold transition-colors duration-300 text-sm uppercase tracking-widest">Daftar Bab</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="beranda" class="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden bg-luxury-dark">
+        <div class="absolute top-0 left-0 w-full h-full overflow-hidden opacity-20">
+            <div class="absolute -top-24 -right-24 w-96 h-96 bg-luxury-gold rounded-full blur-3xl"></div>
+            <div class="absolute bottom-0 left-0 w-72 h-72 bg-luxury-green rounded-full blur-3xl"></div>
+        </div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center gap-12">
+            <!-- Book Cover Area -->
+            <div class="w-full md:w-1/2 flex justify-center">
+                <div class="relative group">
+                    <div class="absolute -inset-1 bg-gradient-to-r from-luxury-gold to-luxury-goldlight rounded-lg blur opacity-25 group-hover:opacity-50 transition duration-1000 group-hover:duration-200"></div>
+                    <div class="relative bg-luxury-dark rounded-lg overflow-hidden shadow-2xl border border-luxury-gold/30" style="width: 320px; height: 480px;">
+                        <!-- FILE COVER: cover-buku.png -->
+                        <img src="cover-buku.png" alt="Cover Buku" class="w-full h-full object-cover" onerror="this.src='https://placehold.co/320x480/064e3b/d4af37?text=Cover+Buku\\n320x480px'">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Text Content -->
+            <div class="w-full md:w-1/2 text-center md:text-left">
+                <div class="inline-block px-4 py-1 mb-6 border border-luxury-gold/50 rounded-full bg-luxury-gold/10">
+                    <span class="text-luxury-gold text-xs font-semibold tracking-[0.2em] uppercase">Edisi Premium</span>
+                </div>
+                <h1 class="font-serif text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight mb-6">
+                    Pembelajaran Bahasa Arab <span class="gold-gradient-text italic">Maharah Qira'ah</span>
+                </h1>
+                <h2 class="font-serif text-xl md:text-2xl text-gray-300 mb-8 font-light">
+                    Berbasis Pilar Perekonomian di Rejang Lebong
+                </h2>
+                
+                <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start mb-8">
+                    <a href="#daftar-bab" class="px-8 py-4 bg-luxury-gold text-luxury-dark font-semibold rounded-sm hover:bg-luxury-goldlight transition-all duration-300 shadow-lg shadow-luxury-gold/20 uppercase tracking-wider text-sm">
+                        Jelajahi Isi Buku
+                    </a>
+                    <a href="#penulis" class="px-8 py-4 border border-luxury-gold text-luxury-gold font-semibold rounded-sm hover:bg-luxury-gold/10 transition-all duration-300 uppercase tracking-wider text-sm">
+                        Tentang Penulis
+                    </a>
+                </div>
+
+                <div class="flex items-center justify-center md:justify-start gap-6 text-gray-400 text-sm">
+                    <div class="flex items-center gap-2">
+                        <svg class="w-5 h-5 text-luxury-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path></svg>
+                        <span>12 Bab Komprehensif</span>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <svg class="w-5 h-5 text-luxury-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064"></path></svg>
+                        <span>Konteks Lokal Rejang Lebong</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About The Book -->
+    <section id="tentang" class="py-24 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="font-serif text-3xl md:text-4xl font-bold text-luxury-green mb-6">Tentang Buku Ini</h2>
+            <div class="w-24 h-1 bg-luxury-gold mx-auto mb-8"></div>
+            <p class="text-lg text-gray-600 leading-relaxed mb-6">
+                Buku ini menghadirkan pendekatan inovatif dalam pembelajaran <strong>Maharah Qira'ah</strong> (Keterampilan Membaca) Bahasa Arab dengan mengintegrasikan 10 pilar perekonomian unggulan di Kabupaten Rejang Lebong. 
+            </p>
+            <p class="text-lg text-gray-600 leading-relaxed">
+                Mulai dari sektor pertanian kopi dan gula aren, industri pengolahan, hingga jasa pendidikan dan pesantren, setiap bab dirancang untuk memperkaya kosakata (mufradat) dan pemahaman teks (qira'ah) siswa melalui konteks nyata yang dekat dengan kehidupan ekonomi masyarakat lokal. Dilengkapi dengan evaluasi UTS dan UAS yang terstruktur.
+            </p>
+        </div>
+    </section>
+
+    <!-- Author Section -->
+    <section id="penulis" class="py-24 bg-luxury-cream relative">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="glass-panel rounded-2xl p-8 md:p-12 flex flex-col md:flex-row items-center gap-12 shadow-xl" style="background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(10px); border: 1px solid rgba(212, 175, 55, 0.3);">
+                
+                <!-- Author Photo Area - UPDATED: photo-penulis.png -->
+                <div class="w-48 h-48 md:w-64 md:h-64 flex-shrink-0 relative group author-photo">
+                    <!-- Outer gold ring -->
+                    <div class="absolute inset-0 rounded-full border-2 border-luxury-gold p-1 shadow-xl shadow-luxury-gold/30 transition-all duration-500 group-hover:shadow-luxury-gold/60 group-hover:scale-105">
+                        <!-- Inner frame -->
+                        <div class="w-full h-full rounded-full overflow-hidden bg-luxury-dark ring-1 ring-luxury-gold/30">
+                            <!-- FILE FOTO PENULIS: photo-penulis.png -->
+                            <img src="photo-penulis.png" 
+                                 alt="Resi Perdani Putri, S.Pd" 
+                                 class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" 
+                                 onerror="this.src='https://placehold.co/400x400/064e3b/d4af37?text=Foto+Penulis+Belum+Dimuat'">
+                        </div>
+                    </div>
+                    <!-- Decorative gold badge -->
+                    <div class="absolute -bottom-1 -right-1 w-10 h-10 bg-luxury-gold rounded-full flex items-center justify-center border-4 border-luxury-cream shadow-lg">
+                        <svg class="w-5 h-5 text-luxury-dark" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M10 2a8 8 0 100 16 8 8 0 000-16zm0 14a6 6 0 110-12 6 6 0 010 12zm-1-9h2v4h-2V7zm0 5h2v2h-2v-2z"/>
+                        </svg>
+                    </div>
+                </div>
+                
+                <!-- Author Info -->
+                <div class="text-center md:text-left flex-1">
+                    <h3 class="font-serif text-3xl font-bold text-luxury-dark mb-2">Resi Perdani Putri, S.Pd</h3>
+                    <p class="text-luxury-gold font-semibold uppercase tracking-wider text-sm mb-4">Penulis & Akademisi</p>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        Mahasiswa S2 Pendidikan Bahasa Arab, Pasca Sarjana IAIN Curup. Berkomitmen untuk mengembangkan materi pembelajaran Bahasa Arab yang kontekstual, relevan, dan memberdayakan potensi lokal Rejang Lebong melalui integrasi bahasa dan ekonomi kreatif.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+                        <a href="mailto:resiperdani8@gmail.com" class="inline-flex items-center gap-2 text-luxury-green hover:text-luxury-gold transition-colors">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                            resiperdani8@gmail.com
+                        </a>
+                        <span class="hidden sm:inline text-gray-400">|</span>
+                        <span class="inline-flex items-center gap-2 text-gray-600">
+                            <svg class="w-5 h-5 text-luxury-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path></svg>
+                            Pasca Sarjana IAIN Curup
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Chapters Section -->
+    <section id="daftar-bab" class="py-24 bg-luxury-dark text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="font-serif text-3xl md:text-4xl font-bold mb-4">Struktur Pembelajaran</h2>
+                <p class="text-gray-400 max-w-2xl mx-auto">12 Bab yang dirancang secara sistematis, mengintegrasikan teks bahasa Arab (Qira'ah) dengan 10 pilar perekonomian Rejang Lebong, disertai evaluasi tengah dan akhir semester.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Bab 1 -->
+                <a href="1.html" target="_blank" class="card-hover group block glass-panel rounded-xl p-8 relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-24 h-24 bg-luxury-gold/10 rounded-bl-full -mr-4 -mt-4 transition-all group-hover:bg-luxury-gold/20"></div>
+                    <div class="text-luxury-gold font-serif text-5xl font-bold opacity-20 group-hover:opacity-40 transition-opacity mb-4">01</div>
+                    <h3 class="font-serif text-xl font-bold text-white mb-2 group-hover:text-luxury-gold transition-colors">Pertanian, Kehutanan, dan Perikanan</h3>
+                    <p class="font-arabic text-2xl text-luxury-goldlight mb-4" dir="rtl">الزراعة والغابات ومصايد الأسماك</p>
+                    <p class="text-gray-400 text-sm leading-relaxed">Kosakata dan teks bacaan seputar komoditas lokal: kopi, gula aren/semut, hortikultura, dan perikanan air tawar.</p>
+                    <div class="mt-6 flex items-center text-luxury-gold text-sm font-semibold uppercase tracking-wider">
+                        Baca Bab <span class="ml-2 group-hover:translate-x-1 transition-transform">→</span>
+                    </div>
+                </a>
+
+                <!-- Bab 2 -->
+                <a href="2.html" target="_blank" class="card-hover group block glass-panel rounded-xl p-8 relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-24 h-24 bg-luxury-gold/10 rounded-bl-full -mr-4 -mt-4 transition-all group-hover:bg-luxury-gold/20"></div>
+                    <div class="text-luxury-gold font-serif text-5xl font-bold opacity-20 group-hover:opacity-40 transition-opacity mb-4">02</div>
+                    <h3 class="font-serif text-xl font-bold text-white mb-2 group-hover:text-luxury-gold transition-colors">Akomodasi dan Makan Minum</h3>
+                    <p class="font-arabic text-2xl text-luxury-goldlight mb-4" dir="rtl">الإقامة والضيافة والطعام</p>
+                    <p class="text-gray-400 text-sm leading-relaxed">Eksplorasi teks tentang kuliner khas, kafe, penginapan, dan penunjang wisata alam di Rejang Lebong.</p>
+                    <div class="mt-6 flex items-center text-luxury-gold text-sm font-semibold uppercase tracking-wider">
+                        Baca Bab <span class="ml-2 group-hover:translate-x-1 transition-transform">→</span>
+                    </div>
+                </a>
+
+                <!-- Bab 3 -->
+                <a href="3.html" target="_blank" class="card-hover group block glass-panel rounded-xl p-8 relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-24 h-24 bg-luxury-gold/10 rounded-bl-full -mr-4 -mt-4 transition-all group-hover:bg-luxury-gold/20"></div>
+                    <div class="text-luxury-gold font-serif text-5xl font-bold opacity-20 group-hover:opacity-40 transition-opacity mb-4">03</div>
+                    <h3 class="font-serif text-xl font-bold text-white mb-2 group-hover:text-luxury-gold transition-colors">Industri Pengolahan</h3>
+                    <p class="font-arabic text-2xl text-luxury-goldlight mb-4" dir="rtl">الصناعة التحويلية</p>
+                    <p class="text-gray-400 text-sm leading-relaxed">Membaca teks terkait pengolahan hasil tani, industri pangan rumahan (UMKM), dan kerajinan meubel kayu.</p>
+                    <div class="mt-6 flex items-center text-luxury-gold text-sm font-semibold uppercase tracking-wider">
+                        Baca Bab <span class="ml-2 group-hover:translate-x-1 transition-transform">→</span>
+                    </div>
+                </a>
+
+                <!-- Bab 4 -->
+                <a href="4.html" target="_blank" class="card-hover group block glass-panel rounded-xl p-8 relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-24 h-24 bg-luxury-gold/10 rounded-bl-full -mr-4 -mt-4 transition-all group-hover:bg-luxury-gold/20"></div>
+                    <div class="text-luxury-gold font-serif text-5xl font-bold opacity-20 group-hover:opacity-40 transition-opacity mb-4">04</div>
+                    <h3 class="font-serif text-xl font-bold text-white mb-2 group-hover:text-luxury-gold transition-colors">Perdagangan dan Reparasi</h3>
+                    <p class="font-arabic text-2xl text-luxury-goldlight mb-4" dir="rtl">التجارة الكبرى والتجزئة</p>
+                    <p class="text-gray-400 text-sm leading-relaxed">Kosakata pasar tradisional (kawasan Curup), toko, agen komoditas, dan aktivitas perdagangan eceran.</p>
+                    <div class="mt-6 flex items-center text-luxury-gold text-sm font-semibold uppercase tracking-wider">
+                        Baca Bab <span class="ml-2 group-hover:translate-x-1 transition-transform">→</span>
+                    </div>
+                </a>
+
+                <!-- Bab 5 -->
+                <a href="5.html" target="_blank" class="card-hover group block glass-panel rounded-xl p-8 relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-24 h-24 bg-luxury-gold/10 rounded-bl-full -mr-4 -mt-4 transition-all group-hover:bg-luxury-gold/20"></div>
+                    <div class="text-luxury-gold font-serif text-5xl font-bold opacity-20 group-hover:opacity-40 transition-opacity mb-4">05</div>
+                    <h3 class="font-serif text-xl font-bold text-white mb-2 group-hover:text-luxury-gold transition-colors">Jasa Keuangan dan Asuransi</h3>
+                    <p class="font-arabic text-2xl text-luxury-goldlight mb-4" dir="rtl">الخدمات المالية والتأمين</p>
+                    <p class="text-gray-400 text-sm leading-relaxed">Teks bacaan mengenai perbankan daerah/nasional, koperasi, pembiayaan, dan transaksi digital.</p>
+                    <div class="mt-6 flex items-center text-luxury-gold text-sm font-semibold uppercase tracking-wider">
+                        Baca Bab <span class="ml-2 group-hover:translate-x-1 transition-transform">→</span>
+                    </div>
+                </a>
+
+                <!-- Bab 6: UTS -->
+                <a href="6.html" target="_blank" class="card-hover group block bg-luxury-gold rounded-xl p-8 relative overflow-hidden text-luxury-dark">
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-white/20 rounded-bl-full -mr-8 -mt-8"></div>
+                    <div class="font-serif text-5xl font-bold opacity-30 mb-4">06</div>
+                    <h3 class="font-serif text-xl font-bold mb-2">Ujian Tengah Semester</h3>
+                    <p class="font-arabic text-2xl mb-4" dir="rtl">امتحان منتصف الفصل الدراسي</p>
+                    <p class="text-luxury-dark/80 text-sm leading-relaxed font-medium">Evaluasi komprehensif Maharah Qira'ah mencakup Bab 1 hingga Bab 5 (Pemahaman teks, mufradat, dan istikhraj al-afkar).</p>
+                    <div class="mt-6 flex items-center text-luxury-dark text-sm font-bold uppercase tracking-wider">
+                        Buka Soal UTS <span class="ml-2 group-hover:translate-x-1 transition-transform">→</span>
+                    </div>
+                </a>
+
+                <!-- Bab 7 -->
+                <a href="7.html" target="_blank" class="card-hover group block glass-panel rounded-xl p-8 relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-24 h-24 bg-luxury-gold/10 rounded-bl-full -mr-4 -mt-4 transition-all group-hover:bg-luxury-gold/20"></div>
+                    <div class="text-luxury-gold font-serif text-5xl font-bold opacity-20 group-hover:opacity-40 transition-opacity mb-4">07</div>
+                    <h3 class="font-serif text-xl font-bold text-white mb-2 group-hover:text-luxury-gold transition-colors">Informasi dan Komunikasi</h3>
+                    <p class="font-arabic text-2xl text-luxury-goldlight mb-4" dir="rtl">المعلومات والاتصالات</p>
+                    <p class="text-gray-400 text-sm leading-relaxed">Pembelajaran teks seputar layanan internet, telekomunikasi, media lokal, dan ekosistem digital.</p>
+                    <div class="mt-6 flex items-center text-luxury-gold text-sm font-semibold uppercase tracking-wider">
+                        Baca Bab <span class="ml-2 group-hover:translate-x-1 transition-transform">→</span>
+                    </div>
+                </a>
+
+                <!-- Bab 8 -->
+                <a href="8.html" target="_blank" class="card-hover group block glass-panel rounded-xl p-8 relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-24 h-24 bg-luxury-gold/10 rounded-bl-full -mr-4 -mt-4 transition-all group-hover:bg-luxury-gold/20"></div>
+                    <div class="text-luxury-gold font-serif text-5xl font-bold opacity-20 group-hover:opacity-40 transition-opacity mb-4">08</div>
+                    <h3 class="font-serif text-xl font-bold text-white mb-2 group-hover:text-luxury-gold transition-colors">Jasa Kesehatan dan Sosial</h3>
+                    <p class="font-arabic text-2xl text-luxury-goldlight mb-4" dir="rtl">الخدمات الصحية والاجتماعية</p>
+                    <p class="text-gray-400 text-sm leading-relaxed">Kosakata dan percakapan terkait rumah sakit, puskesmas, klinik, apotek, dan layanan sosial masyarakat.</p>
+                    <div class="mt-6 flex items-center text-luxury-gold text-sm font-semibold uppercase tracking-wider">
+                        Baca Bab <span class="ml-2 group-hover:translate-x-1 transition-transform">→</span>
+                    </div>
+                </a>
+
+                <!-- Bab 9 -->
+                <a href="9.html" target="_blank" class="card-hover group block glass-panel rounded-xl p-8 relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-24 h-24 bg-luxury-gold/10 rounded-bl-full -mr-4 -mt-4 transition-all group-hover:bg-luxury-gold/20"></div>
+                    <div class="text-luxury-gold font-serif text-5xl font-bold opacity-20 group-hover:opacity-40 transition-opacity mb-4">09</div>
+                    <h3 class="font-serif text-xl font-bold text-white mb-2 group-hover:text-luxury-gold transition-colors">Jasa Pendidikan</h3>
+                    <p class="font-arabic text-2xl text-luxury-goldlight mb-4" dir="rtl">الخدمات التعليمية</p>
+                    <p class="text-gray-400 text-sm leading-relaxed">Teks bacaan tentang lingkungan sekolah, pesantren, lembaga kursus, dan perguruan tinggi di Rejang Lebong.</p>
+                    <div class="mt-6 flex items-center text-luxury-gold text-sm font-semibold uppercase tracking-wider">
+                        Baca Bab <span class="ml-2 group-hover:translate-x-1 transition-transform">→</span>
+                    </div>
+                </a>
+
+                <!-- Bab 10 -->
+                <a href="10.html" target="_blank" class="card-hover group block glass-panel rounded-xl p-8 relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-24 h-24 bg-luxury-gold/10 rounded-bl-full -mr-4 -mt-4 transition-all group-hover:bg-luxury-gold/20"></div>
+                    <div class="text-luxury-gold font-serif text-5xl font-bold opacity-20 group-hover:opacity-40 transition-opacity mb-4">10</div>
+                    <h3 class="font-serif text-xl font-bold text-white mb-2 group-hover:text-luxury-gold transition-colors">Transportasi dan Pergudangan</h3>
+                    <p class="font-arabic text-2xl text-luxury-goldlight mb-4" dir="rtl">النقل والتخزين</p>
+                    <p class="text-gray-400 text-sm leading-relaxed">Materi qira'ah mengenai angkutan penumpang, logistik distribusi hasil bumi antar-kabupaten, dan penyimpanan.</p>
+                    <div class="mt-6 flex items-center text-luxury-gold text-sm font-semibold uppercase tracking-wider">
+                        Baca Bab <span class="ml-2 group-hover:translate-x-1 transition-transform">→</span>
+                    </div>
+                </a>
+
+                <!-- Bab 11 -->
+                <a href="11.html" target="_blank" class="card-hover group block glass-panel rounded-xl p-8 relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-24 h-24 bg-luxury-gold/10 rounded-bl-full -mr-4 -mt-4 transition-all group-hover:bg-luxury-gold/20"></div>
+                    <div class="text-luxury-gold font-serif text-5xl font-bold opacity-20 group-hover:opacity-40 transition-opacity mb-4">11</div>
+                    <h3 class="font-serif text-xl font-bold text-white mb-2 group-hover:text-luxury-gold transition-colors">Konstruksi dan Real Estat</h3>
+                    <p class="font-arabic text-2xl text-luxury-goldlight mb-4" dir="rtl">البناء والعقارات</p>
+                    <p class="text-gray-400 text-sm leading-relaxed">Pembahasan teks terkait pembangunan infrastruktur, fasilitas publik, ruko, dan perumahan di daerah.</p>
+                    <div class="mt-6 flex items-center text-luxury-gold text-sm font-semibold uppercase tracking-wider">
+                        Baca Bab <span class="ml-2 group-hover:translate-x-1 transition-transform">→</span>
+                    </div>
+                </a>
+
+                <!-- Bab 12: UAS -->
+                <a href="12.html" target="_blank" class="card-hover group block bg-luxury-gold rounded-xl p-8 relative overflow-hidden text-luxury-dark">
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-white/20 rounded-bl-full -mr-8 -mt-8"></div>
+                    <div class="font-serif text-5xl font-bold opacity-30 mb-4">12</div>
+                    <h3 class="font-serif text-xl font-bold mb-2">Ujian Akhir Semester</h3>
+                    <p class="font-arabic text-2xl mb-4" dir="rtl">امتحان نهاية الفصل الدراسي</p>
+                    <p class="text-luxury-dark/80 text-sm leading-relaxed font-medium">Evaluasi akhir komprehensif mencakup seluruh pilar perekonomian (Bab 1-5 & 7-11) dengan fokus pada analisis teks dan istimbath al-qawaid.</p>
+                    <div class="mt-6 flex items-center text-luxury-dark text-sm font-bold uppercase tracking-wider">
+                        Buka Soal UAS <span class="ml-2 group-hover:translate-x-1 transition-transform">→</span>
+                    </div>
+                </a>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-luxury-dark border-t border-luxury-gold/20 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="text-center md:text-left">
+                <h4 class="font-serif text-xl font-bold text-luxury-gold mb-2">Maharah Qira'ah</h4>
+                <p class="text-gray-500 text-sm">© 2026 Resi Perdani Putri, S.Pd. All rights reserved.</p>
+            </div>
+            <div class="flex gap-6">
+                <a href="mailto:resiperdani8@gmail.com" class="text-gray-400 hover:text-luxury-gold transition-colors text-sm">resiperdani8@gmail.com</a>
+                <span class="text-gray-600">|</span>
+                <span class="text-gray-400 text-sm">IAIN Curup, Rejang Lebong</span>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bab 10: Transportasi dan Pergudangan - Maharah Qira'ah</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        luxury: {
+                            dark: '#0f172a',
+                            green: '#064e3b',
+                            gold: '#d4af37',
+                            goldlight: '#f3e5ab',
+                            cream: '#faf9f6',
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        sans: ['"Inter"', 'sans-serif'],
+                        arabic: ['"Amiri"', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        .gold-gradient-text {
+            background: linear-gradient(135deg, #d4af37 0%, #f3e5ab 50%, #d4af37 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .arabic-text {
+            line-height: 2.5;
+            font-size: 1.5rem;
+        }
+        @media (min-width: 768px) {
+            .arabic-text {
+                font-size: 1.75rem;
+            }
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(212, 175, 55, 0.3);
+        }
+        .dark-glass {
+            background: rgba(15, 23, 42, 0.8);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+        }
+        .animate-fade-in {
+            animation: fadeIn 0.5s ease-in-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="bg-luxury-cream text-luxury-dark font-sans antialiased">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-luxury-dark/95 backdrop-blur-md border-b border-luxury-gold/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <a href="index.html" class="flex items-center gap-3 group">
+                    <svg class="w-6 h-6 text-luxury-gold group-hover:-translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path></svg>
+                    <span class="font-serif text-lg font-bold text-luxury-gold">Kembali ke Beranda</span>
+                </a>
+                <div class="hidden md:flex items-center gap-2">
+                    <span class="text-gray-400 text-sm">Bab 10 dari 12</span>
+                    <div class="w-32 h-1.5 bg-gray-700 rounded-full overflow-hidden">
+                        <div class="h-full bg-luxury-gold w-[83%]"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header Section -->
+    <header class="pt-32 pb-16 bg-luxury-dark relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-96 h-96 bg-luxury-gold/10 rounded-full blur-3xl -mr-20 -mt-20"></div>
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+            <div class="inline-block px-4 py-1 mb-6 border border-luxury-gold/50 rounded-full bg-luxury-gold/10">
+                <span class="text-luxury-gold text-xs font-semibold tracking-[0.2em] uppercase">Pilar Perekonomian 9</span>
+            </div>
+            <h1 class="font-serif text-3xl md:text-5xl font-bold text-white mb-4">
+                Transportasi <span class="gold-gradient-text italic">dan Pergudangan</span>
+            </h1>
+            <h2 class="font-arabic text-3xl md:text-4xl text-luxury-goldlight mt-6 leading-relaxed" dir="rtl" lang="ar">
+                النَّقْلُ وَالتَّخْزِينُ فِي رِيجَانْغْ لِيبُونْغْ
+            </h2>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+        
+        <!-- Arabic Text (Qira'ah) -->
+        <article class="glass-panel rounded-2xl p-8 md:p-12 shadow-xl mb-16 relative">
+            <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-luxury-gold to-transparent"></div>
+            
+            <div class="font-arabic arabic-text text-luxury-dark text-justify" dir="rtl" lang="ar">
+                <p class="mb-8">
+                    يُمَثِّلُ قِطَاعُ النَّقْلِ وَالتَّخْزِينِ شِرْيَانًا حَيَوِيًّا يَرْبِطُ أَجْزَاءَ مُقَاطَعَةِ رِيجَانْغْ لِيبُونْغْ بِبَعْضِهَا الْبَعْضِ، وَيَصِلُهَا بِمَدِينَةِ بِنْغْكُولُو وَالْمُحَافَظَاتِ الْمُجَاوِرَةِ. وَنَظَرًا لِطَبِيعَةِ الْمِنْطَقَةِ الْجَبَلِيَّةِ وَاعْتِمَادِهَا الْكَبِيرِ عَلَى التِّجَارَةِ وَالزِّرَاعَةِ، يَلْعَبُ هَذَا الْقِطَاعُ دَوْرًا مِحْوَرِيًّا فِي تَسْهِيلِ حَرَكَةِ الْأَفْرَادِ وَتَدَفُّقِ السِّلَعِ. فَكُلَّمَا كَانَتْ شَبَكَةُ الْمُوَاصَلَاتِ وَاللُّوجِسْتِيَّاتِ كَفُؤَةً، زَادَتْ سُرْعَةُ التَّبَادُلِ التِّجَارِيِّ وَانْخَفَضَتْ تَكَالِيفُ التَّوْزِيعِ فِي السُّوقِ الْمَحَلِّيَّةِ.
+                </p>
+                <p class="mb-8">
+                    فِي مَجَالِ النَّقْلِ، تَتَنَوَّعُ وَسَائِلُ الْمُوَاصَلَاتِ الْمُتَاحَةُ فِي رِيجَانْغْ لِيبُونْغْ مَا بَيْنَ حَافِلَاتِ الرُّكَّابِ، وَسَيَّارَاتِ الْأُجْرَةِ، وَشَاحِنَاتِ نَقْلِ الْبَضَائِعِ الَّتِي تَعْمَلُ عَلَى طُولِ الطُّرُقِ الرَّئِيسِيَّةِ وَالرِّيفِيَّةِ. وَتُؤَدِّي شَاحِنَاتُ النَّقْلِ مُهِمَّةً أَسَاسِيَّةً فِي شَحْنِ الْخَضْرَاوَاتِ الطَّازَجَةِ، وَالْقَهْوَةِ، وَسُكَّرِ النَّخِيلِ مِنَ الْمَزَارِعِ إِلَى مَرَاكِزِ التَّسْوِيقِ وَالْمُدُنِ الْكُبْرَى. كَمَا سَاهَمَ ظُهُورُ خِدْمَاتِ التَّوْصِيلِ السَّرِيعِ وَالتَّطْبِيقَاتِ الرَّقْمِيَّةِ لِلنَّقْلِ فِي تَيْسِيرِ التَّنَقُّلِ الْيَوْمِيِّ لِلسُّكَّانِ وَدَعْمِ التِّجَارَةِ الْإِلِكْتُرُونِيَّةِ.
+                </p>
+                <p class="mb-8">
+                    أَمَّا فِيمَا يَتَعَلَّقُ بِقِطَاعِ التَّخْزِينِ، فَتُعَدُّ الْمُسْتَوْدَعَاتُ وَمَرَاكِزُ التَّجْمِيعِ عُنْصَرًا لَا غِنَى عَنْهُ لِلْحِفَاظِ عَلَى جَوْدَةِ السِّلَعِ وَالْمَحَاصِيلِ الزِّرَاعِيَّةِ قَبْلَ تَوْزِيعِهَا. وَتَنْتَشِرُ فِي مَدِينَةِ تْشُورُوبْ وَالْمَنَاطِقِ الْإِنْتَاجِيَّةِ مَخَازِنُ مُجَهَّزَةٌ لِتَخْزِينِ الْحُبُوبِ، وَالْبُنِّ، وَالْمَوَادِّ الْغِذَائِيَّةِ الْأَسَاسِيَّةِ، بِالْإِضَافَةِ إِلَى الْمُبَرِّدَاتِ الَّتِي تَحْفَظُ الْخَضْرَاوَاتِ وَالْفَوَاكِهَ مِنَ التَّلَفِ. وَيُسَاعِدُ التَّخْزِينُ السَّلِيمُ عَلَى ضَمَانِ اسْتِقْرَارِ الْإِمْدَادَاتِ فِي الْأَسْوَاقِ عَلَى مَدَارِ الْعَامِ.
+                </p>
+                <p class="mb-8">
+                    وَبِالْإِضَافَةِ إِلَى ذَلِكَ، يُولِّدُ قِطَاعُ النَّقْلِ وَالتَّخْزِينِ فُرَصَ عَمَلٍ مُتَعَدِّدَةً لِلسَّائِقِينَ، وَعُمَّالِ الشَّحْنِ وَالتَّفْرِيغِ، وَمُدِيرِي الْمُسْتَوْدَعَاتِ، وَفَنِّيِّي الصِّيَانَةِ. وَمَعَ ذَلِكَ، يَتَطَلَّبُ هَذَا الْقِطَاعُ اسْتِمْرَارَ تَحْسِينِ جَوْدَةِ الطُّرُقِ الرِّيفِيَّةِ وَتَطْوِيرِ مَرَافِقِ التَّخْزِينِ الْحَدِيثَةِ لِمُوَاجَهَةِ التَّحَدِّيَاتِ الْجُغْرَافِيَّةِ وَتَقْلِيلِ فَوَاقِدِ الْمَحَاصِيلِ أَثْنَاءَ عَمَلِيَّاتِ النَّقْلِ.
+                </p>
+                <p>
+                    وَفِي الْخِتَامِ، يُعَدُّ قِطَاعُ النَّقْلِ وَالتَّخْزِينِ دِعَامَةً رَئِيسِيَّةً لِتَعْزِيزِ التَّنَافُسِيَّةِ الِاقْتِصَادِيَّةِ لِمُقَاطَعَةِ رِيجَانْغْ لِيبُونْغْ. فَمِنْ خِلَالِ تَحْدِيثِ الْبِنْيَةِ التَّحْتِيَّةِ لِلطُّرُقِ وَتَبَنِّي أَنْظِمَةِ اللُّوجِسْتِيَّاتِ الْحَدِيثَةِ، سَيَتَمَكَّنُ هَذَا الْقِطَاعُ مِنْ رَبْطِ الْإِنْتَاجِ الْمَحَلِّيِّ بِالْأَسْوَاقِ الْإِقْلِيمِيَّةِ بِكِفَاءَةٍ أَعْلَى، مِمَّا يَدْفَعُ بِعَجَلَةِ التَّنْمِيَةِ وَالِازْدِهَارِ فِي جَمِيعِ أَرْجَاءِ الْمُقَاطَعَةِ.
+                </p>
+            </div>
+        </article>
+
+        <!-- Mufradat Mufidah (Vocabulary) -->
+        <section class="mb-16">
+            <h3 class="font-serif text-2xl font-bold text-luxury-green mb-6 flex items-center gap-3">
+                <span class="w-8 h-8 rounded-full bg-luxury-gold text-luxury-dark flex items-center justify-center text-sm font-bold">م</span>
+                مفردات مفيدة (Kosakata Penting)
+            </h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div class="bg-white p-4 rounded-lg border-l-4 border-luxury-gold shadow-sm flex justify-between items-center">
+                    <span class="font-arabic text-xl text-luxury-green" dir="rtl">النَّقْلُ وَالتَّخْزِينُ</span>
+                    <span class="text-gray-600 font-medium">Transportasi dan Pergudangan</span>
+                </div>
+                <div class="bg-white p-4 rounded-lg border-l-4 border-luxury-gold shadow-sm flex justify-between items-center">
+                    <span class="font-arabic text-xl text-luxury-green" dir="rtl">اللُّوجِسْتِيَّاتُ</span>
+                    <span class="text-gray-600 font-medium">Logistik</span>
+                </div>
+                <div class="bg-white p-4 rounded-lg border-l-4 border-luxury-gold shadow-sm flex justify-between items-center">
+                    <span class="font-arabic text-xl text-luxury-green" dir="rtl">حَافِلَاتُ الرُّكَّابِ</span>
+                    <span class="text-gray-600 font-medium">Bus Penumpang</span>
+                </div>
+                <div class="bg-white p-4 rounded-lg border-l-4 border-luxury-gold shadow-sm flex justify-between items-center">
+                    <span class="font-arabic text-xl text-luxury-green" dir="rtl">شَاحِنَاتُ نَقْلِ الْبَضَائِعِ</span>
+                    <span class="text-gray-600 font-medium">Truk Pengangkut Barang</span>
+                </div>
+                <div class="bg-white p-4 rounded-lg border-l-4 border-luxury-gold shadow-sm flex justify-between items-center">
+                    <span class="font-arabic text-xl text-luxury-green" dir="rtl">الْمُسْتَوْدَعَاتُ</span>
+                    <span class="text-gray-600 font-medium">Gudang-gudang</span>
+                </div>
+                <div class="bg-white p-4 rounded-lg border-l-4 border-luxury-gold shadow-sm flex justify-between items-center">
+                    <span class="font-arabic text-xl text-luxury-green" dir="rtl">مَرَاكِزُ التَّجْمِيعِ</span>
+                    <span class="text-gray-600 font-medium">Pusat Pengumpulan</span>
+                </div>
+                <div class="bg-white p-4 rounded-lg border-l-4 border-luxury-gold shadow-sm flex justify-between items-center">
+                    <span class="font-arabic text-xl text-luxury-green" dir="rtl">الْمُبَرِّدَاتُ</span>
+                    <span class="text-gray-600 font-medium">Pendingin / Kulkas</span>
+                </div>
+                <div class="bg-white p-4 rounded-lg border-l-4 border-luxury-gold shadow-sm flex justify-between items-center">
+                    <span class="font-arabic text-xl text-luxury-green" dir="rtl">فَوَاقِدُ الْمَحَاصِيلِ</span>
+                    <span class="text-gray-600 font-medium">Kehilangan Hasil Panen</span>
+                </div>
+                <div class="bg-white p-4 rounded-lg border-l-4 border-luxury-gold shadow-sm flex justify-between items-center">
+                    <span class="font-arabic text-xl text-luxury-green" dir="rtl">التَّنَافُسِيَّةِ الِاقْتِصَادِيَّةِ</span>
+                    <span class="text-gray-600 font-medium">Daya Saing Ekonomi</span>
+                </div>
+                <div class="bg-white p-4 rounded-lg border-l-4 border-luxury-gold shadow-sm flex justify-between items-center">
+                    <span class="font-arabic text-xl text-luxury-green" dir="rtl">الشَّحْنُ وَالتَّفْرِيغُ</span>
+                    <span class="text-gray-600 font-medium">Bongkar Muat</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Uji Formatif Section -->
+        <section class="dark-glass rounded-2xl p-8 md:p-12 shadow-2xl text-white">
+            <div class="flex items-center gap-4 mb-8 border-b border-luxury-gold/30 pb-4">
+                <div class="w-12 h-12 rounded-full bg-luxury-gold flex items-center justify-center text-luxury-dark font-bold text-xl">U</div>
+                <div>
+                    <h3 class="font-serif text-2xl font-bold text-luxury-gold">Uji Formatif Bab 10</h3>
+                    <p class="text-gray-400 text-sm">Uji pemahaman Qira'ah, Istikhraj al-Mufradat, dan Tarjamah</p>
+                </div>
+            </div>
+
+            <!-- Soal 1: Istikhraj -->
+            <div class="mb-8">
+                <h4 class="font-semibold text-lg mb-3 text-luxury-goldlight">أَوَّلًا: اسْتَخْرِجْ خَمْسَ كَلِمَاتٍ مُتَعَلِّقَةٍ بِالنَّقْلِ وَالتَّخْزِينِ مِنَ النَّصِّ السَّابِقِ! <br><span class="text-sm text-gray-400 font-normal">(Ekstrak 5 kosakata terkait transportasi dan pergudangan dari teks di atas!)</span></h4>
+                <div class="bg-luxury-dark/50 p-4 rounded-lg border border-gray-700">
+                    <p class="text-gray-400 italic text-sm mb-2">Jawaban Anda:</p>
+                    <textarea class="w-full bg-transparent border-b border-gray-600 focus:border-luxury-gold outline-none text-lg font-arabic dir-rtl p-2 text-white" rows="3" placeholder="اكتب الإجابة هنا..."></textarea>
+                </div>
+            </div>
+
+            <!-- Soal 2: Fahm al-Maqru -->
+            <div class="mb-8">
+                <h4 class="font-semibold text-lg mb-3 text-luxury-goldlight">ثَانِيًا: اخْتَرِ الْإِجَابَةَ الصَّحِيحَةَ! <br><span class="text-sm text-gray-400 font-normal">(Pilih jawaban yang benar berdasarkan teks!)</span></h4>
+                
+                <div class="space-y-4">
+                    <div class="bg-luxury-dark/50 p-4 rounded-lg border border-gray-700">
+                        <p class="font-arabic text-xl mb-3 dir-rtl">١. مَا هِيَ الْمُهَمَّةُ الْأَسَاسِيَّةُ الَّتِي تُؤَدِّيهَا شَاحِنَاتُ النَّقْلِ فِي رِيجَانْغْ لِيبُونْغْ؟</p>
+                        <div class="space-y-2 text-gray-300">
+                            <label class="flex items-center gap-3 cursor-pointer hover:text-luxury-gold transition-colors">
+                                <input type="radio" name="q1" class="accent-luxury-gold w-4 h-4">
+                                <span>أ. نَقْلُ السُّيَّاحِ إِلَى الْمَعَالِمِ الطَّبِيعِيَّةِ فَقَطْ</span>
+                            </label>
+                            <label class="flex items-center gap-3 cursor-pointer hover:text-luxury-gold transition-colors">
+                                <input type="radio" name="q1" class="accent-luxury-gold w-4 h-4">
+                                <span>ب. شَحْنُ الْخَضْرَاوَاتِ الطَّازَجَةِ وَالْقَهْوَةِ وَسُكَّرِ النَّخِيلِ مِنَ الْمَزَارِعِ إِلَى مَرَاكِزِ التَّسْوِيقِ وَالْمُدُنِ الْكُبْرَى</span>
+                            </label>
+                            <label class="flex items-center gap-3 cursor-pointer hover:text-luxury-gold transition-colors">
+                                <input type="radio" name="q1" class="accent-luxury-gold w-4 h-4">
+                                <span>ج. تَوْزِيعُ الْمَوَادِّ الْغِذَائِيَّةِ الْمُسْتَوْرَدَةِ مِنَ الْخَارِجِ</span>
+                            </label>
+                            <label class="flex items-center gap-3 cursor-pointer hover:text-luxury-gold transition-colors">
+                                <input type="radio" name="q1" class="accent-luxury-gold w-4 h-4">
+                                <span>د. تَشْيِيدُ الطُّرُقِ الْجَبَلِيَّةِ وَالْجُسُورِ</span>
+                            </label>
+                            <label class="flex items-center gap-3 cursor-pointer hover:text-luxury-gold transition-colors">
+                                <input type="radio" name="q1" class="accent-luxury-gold w-4 h-4">
+                                <span>هـ. تَخْزِينُ الْمَحَاصِيلِ الزِّرَاعِيَّةِ فِي الْمَزَارِعِ مُبَاشَرَةً</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="bg-luxury-dark/50 p-4 rounded-lg border border-gray-700">
+                        <p class="font-arabic text-xl mb-3 dir-rtl">٢. لِمَاذَا يَتَطَلَّبُ قِطَاعُ النَّقْلِ وَالتَّخْزِينِ تَطْوِيرَ الْمُبَرِّدَاتِ وَالْمُسْتَوْدَعَاتِ الْحَدِيثَةِ؟</p>
+                        <div class="space-y-2 text-gray-300">
+                            <label class="flex items-center gap-3 cursor-pointer hover:text-luxury-gold transition-colors">
+                                <input type="radio" name="q2" class="accent-luxury-gold w-4 h-4">
+                                <span>أ. لِرَفْعِ أَسْعَارِ السِّلَعِ فِي السُّوقِ الْمَحَلِّيَّةِ</span>
+                            </label>
+                            <label class="flex items-center gap-3 cursor-pointer hover:text-luxury-gold transition-colors">
+                                <input type="radio" name="q2" class="accent-luxury-gold w-4 h-4">
+                                <span>ب. لِلْحِفَاظِ عَلَى جَوْدَةِ الْخَضْرَاوَاتِ وَالْفَوَاكِهَ مِنَ التَّلَفِ وَتَقْلِيلِ فَوَاقِدِ الْمَحَاصِيلِ أَثْنَاءَ النَّقْلِ</span>
+                            </label>
+                            <label class="flex items-center gap-3 cursor-pointer hover:text-luxury-gold transition-colors">
+                                <input type="radio" name="q2" class="accent-luxury-gold w-4 h-4">
+                                <span>ج. لِمَنْعِ تَدَفُّقِ السِّلَعِ إِلَى الْمُحَافَظَاتِ الْأُخْرَى</span>
+                            </label>
+                            <label class="flex items-center gap-3 cursor-pointer hover:text-luxury-gold transition-colors">
+                                <input type="radio" name="q2" class="accent-luxury-gold w-4 h-4">
+                                <span>د. لِتَقْلِيلِ فُرَصِ الْعَمَلِ لِعُمَّالِ الشَّحْنِ وَالتَّفْرِيغِ</span>
+                            </label>
+                            <label class="flex items-center gap-3 cursor-pointer hover:text-luxury-gold transition-colors">
+                                <input type="radio" name="q2" class="accent-luxury-gold w-4 h-4">
+                                <span>هـ. لِإِغْلَاقِ الْمَزَارِعِ الصَّغِيرَةِ وَتَرْكِيزِ الْإِنْتَاجِ فِي مَكَانٍ وَاحِدٍ</span>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Soal 3: Tarjamah -->
+            <div class="mb-8">
+                <h4 class="font-semibold text-lg mb-3 text-luxury-goldlight">ثَالِثًا: تَرْجِمْ هَذِهِ الْجُمْلَةَ إِلَى اللُّغَةِ الْإِنْدُونِيسِيَّةِ! <br><span class="text-sm text-gray-400 font-normal">(Terjemahkan kalimat berikut ke dalam Bahasa Indonesia!)</span></h4>
+                <div class="bg-luxury-gold/10 border border-luxury-gold/30 p-6 rounded-lg mb-4">
+                    <p class="font-arabic text-2xl text-center text-luxury-goldlight dir-rtl">
+                        "يُعَدُّ قِطَاعُ النَّقْلِ وَالتَّخْزِينِ دِعَامَةً رَئِيسِيَّةً لِتَعْزِيزِ التَّنَافُسِيَّةِ الِاقْتِصَادِيَّةِ لِمُقَاطَعَةِ رِيجَانْغْ لِيبُونْغْ"
+                    </p>
+                </div>
+                <textarea class="w-full bg-luxury-dark/50 border border-gray-600 rounded-lg focus:border-luxury-gold outline-none text-white p-4" rows="3" placeholder="Tulis terjemahan Anda di sini..."></textarea>
+            </div>
+
+            <!-- Toggle Jawaban -->
+            <div class="mt-8">
+                <button onclick="toggleJawaban()" class="w-full py-3 bg-luxury-gold text-luxury-dark font-bold rounded-lg hover:bg-luxury-goldlight transition-colors flex items-center justify-center gap-2">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"></path></svg>
+                    Lihat Kunci Jawaban
+                </button>
+                
+                <div id="kunciJawaban" class="hidden mt-6 space-y-4 bg-luxury-dark p-6 rounded-lg border border-luxury-gold/30 animate-fade-in">
+                    <h5 class="font-bold text-luxury-gold mb-4">Kunci Jawaban (مِفْتَاحُ الْإِجَابَةِ):</h5>
+                    <div class="space-y-3 text-sm text-gray-300">
+                        <p><strong class="text-white">أَوَّلًا (Istikhraj):</strong> النَّقْلِ وَالتَّخْزِينِ, اللُّوجِسْتِيَّاتِ, حَافِلَاتِ الرُّكَّابِ, شَاحِنَاتِ نَقْلِ الْبَضَائِعِ, الْمُسْتَوْدَعَاتُ, مَرَاكِزُ التَّجْمِيعِ, الْمُبَرِّدَاتُ, فَوَاقِدِ الْمَحَاصِيلِ, التَّنَافُسِيَّةِ الِاقْتِصَادِيَّةِ, الشَّحْنُ وَالتَّفْرِيغُ, خِدْمَاتِ التَّوْصِيلِ السَّرِيعِ (pilih 5).</p>
+                        <p><strong class="text-white">ثَانِيًا (Fahm al-Maqru'):</strong> <br>1. ب. شَحْنُ الْخَضْرَاوَاتِ الطَّازَجَةِ وَالْقَهْوَةِ وَسُكَّرِ النَّخِيلِ مِنَ الْمَزَارِعِ إِلَى مَرَاكِزِ التَّسْوِيقِ وَالْمُدُنِ الْكُبْرَى <br>2. ب. لِلْحِفَاظِ عَلَى جَوْدَةِ الْخَضْرَاوَاتِ وَالْفَوَاكِهَ مِنَ التَّلَفِ وَتَقْلِيلِ فَوَاقِدِ الْمَحَاصِيلِ أَثْنَاءَ النَّقْلِ</p>
+                        <p><strong class="text-white">ثَالِثًا (Tarjamah):</strong> "Sektor transportasi dan pergudangan merupakan pilar utama dalam memperkuat daya saing ekonomi Kabupaten Rejang Lebong."</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Chapter Navigation -->
+        <div class="flex justify-between items-center mt-16 pt-8 border-t border-gray-300">
+            <a href="9.html" class="flex items-center gap-2 text-gray-500 hover:text-luxury-green transition-colors font-medium">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 17l-5-5m0 0l5-5m-5 5h12"></path></svg>
+                Bab Sebelumnya
+            </a>
+            <a href="11.html" class="flex items-center gap-2 bg-luxury-green text-white px-6 py-3 rounded-lg hover:bg-luxury-dark transition-colors font-medium shadow-lg shadow-luxury-green/30">
+                Bab Selanjutnya
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+            </a>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-luxury-dark border-t border-luxury-gold/20 py-8 mt-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p class="text-gray-500 text-sm">© 2026 Resi Perdani Putri, S.Pd | Pembelajaran Bahasa Arab Berbasis Pilar Perekonomian di Rejang Lebong</p>
+        </div>
+    </footer>
+
+    <!-- Script for Interactive Formative Test -->
+    <script>
+        function toggleJawaban() {
+            const jawabanDiv = document.getElementById('kunciJawaban');
+            if (jawabanDiv.classList.contains('hidden')) {
+                jawabanDiv.classList.remove('hidden');
+                jawabanDiv.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+            } else {
+                jawabanDiv.classList.add('hidden');
+            }
+        }
+    </script>
+</body>
+</html>
